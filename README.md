@@ -31,20 +31,12 @@ The Age Calculator is a Python-based project that calculates a person's age usin
 
 ## Example
 ```text
-===== AGE CALCULATOR =====
-
-Enter your birth year: 2005
-Enter your birth month (1-12): 5
-Enter your birth day: 15
-
-===== YOUR AGE DETAILS =====
-Birth Date: 2005-05-15
+===== Your Age Details =====
+Birth Year: 2005
+Current Year: 2026
 Your Age: 21 years
-
-Total Weeks: ...
-Total Days: ...
-
-You are eligible to vote!
+Approximate Age in Months: 252
+Approximate Age in Days: 7665
 Category: Adult
 
 Calculate again? (yes/no):
