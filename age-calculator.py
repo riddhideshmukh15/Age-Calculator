@@ -25,11 +25,20 @@ while True:
             print("Approximate Age in Months:", age * 12)
             print("Approximate Age in Days:", age * 365)
 
+            if age <= 12:
+                print("Category: Child")
+            elif age <= 19:
+                print("Category: Teenager")
+            elif age <= 59:
+                print("Category: Adult")
+            else:
+                print("Category: Senior Citizen")
         again = input("\nCalculate again? (yes/no): ").lower()
-
+        
         if again != "yes":
-            print("Thank you for using Age Calculator!")
-            break
-
+                    print("Thank you for using Age Calculator!")
+                    break
     except ValueError:
-        print("Invalid input! Please enter a number.")
+        print("Invalid input! Please enter a valid date.")
+
+    
